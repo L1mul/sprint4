@@ -16,7 +16,6 @@ const (
 )
 
 // parsePackage парсит строку формата "678,3h50m" и
-// возвращает количество шагов и длительность прогулки.
 func parsePackage(data string) (int, time.Duration, error) {
 	parts := strings.Split(data, ",")
 	if len(parts) != 2 {
